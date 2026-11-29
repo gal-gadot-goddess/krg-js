@@ -4990,5 +4990,35 @@
       "shorts"
     ],
     "description": "\u26a1 Procedural 3D WebGL Visualization: 3D Mandelbulb Hypercomplex Fractal rendered live at 60 FPS using Three.js and JavaScript!\n\n\ud83d\udc68\u200d\ud83d\udcbb Source Code & Visual Algorithms available in the project.\n\u2728 Follow @kreggsjs for daily 3D algorithmic code art reels.\n\n#threejs #webgl #javascript #creativecoding #codeart #developer #mathart #reels #shorts"
+  },
+  {
+    "visualizer_id": "julia_quaternion_4d_slice",
+    "variation_index": 0,
+    "title": "Mind-Blowing 4D Quaternion Julia Fractal (Three.js 60 FPS) #Shorts",
+    "suggested_titles": [
+      "Mind-Blowing 4D Quaternion Julia Fractal in JavaScript #Shorts",
+      "Watch Three.js Render This 4D Quaternion Julia Fractal Live! #CodeArt",
+      "Can You Code This in Three.js? 4D Quaternion Julia Fractal #WebDev"
+    ],
+    "category": "Science & Technology",
+    "duration_sec": 12,
+    "resolution": "1080x1920 (9:16 Full-Screen)",
+    "fps": 60,
+    "video_file": "reel_julia_quaternion_4d_slice_var_1.mp4",
+    "preview_image": "reel_julia_quaternion_4d_slice_var_1_preview.png",
+    "tags": [
+      "threejs",
+      "webgl",
+      "javascript",
+      "creativecoding",
+      "codeart",
+      "html5",
+      "programming",
+      "frontend",
+      "developer",
+      "reels",
+      "shorts"
+    ],
+    "description": "\u26a1 Procedural 3D WebGL Visualization: 4D Quaternion Julia Fractal rendered live at 60 FPS using Three.js and JavaScript!\n\n\ud83d\udc68\u200d\ud83d\udcbb Source Code & Visual Algorithms available in the project.\n\u2728 Follow @kreggsjs for daily 3D algorithmic code art reels.\n\n#threejs #webgl #javascript #creativecoding #codeart #developer #mathart #reels #shorts"
   }
 ]
